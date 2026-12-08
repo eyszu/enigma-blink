@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Blink</RootNamespace>
+    <AssemblyName>Blink.Enigma</AssemblyName>
+    <PackageId>Enigma-Blink</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Eyzu</Authors>
+    <Description>HTML templates for the Enigma web framework</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryUrl>https://github.com/eyszu/enigma-blink</RepositoryUrl>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Blink/Blink.csproj" />
+    <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>
