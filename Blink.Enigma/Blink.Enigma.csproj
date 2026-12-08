@@ -4,9 +4,9 @@
     <RootNamespace>Blink</RootNamespace>
     <AssemblyName>Blink.Enigma</AssemblyName>
     <PackageId>Enigma-Blink</PackageId>
-    <Version>0.1.0</Version>
-    <Authors>Eyzu</Authors>
-    <Description>HTML templates for the Enigma web framework</Description>
+    <Version>1.0.0</Version>
+    <Description>Blink templates for the Enigma web framework</Description>
+    <PackageTags>enigma;html;template</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <RepositoryUrl>https://github.com/eyszu/enigma-blink</RepositoryUrl>
@@ -15,5 +15,8 @@
   <ItemGroup>
     <ProjectReference Include="../Blink/Blink.csproj" />
     <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Enigma-Framework" Version="1.0.1" />
   </ItemGroup>
 </Project>

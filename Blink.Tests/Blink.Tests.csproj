@@ -7,6 +7,7 @@
   <ItemGroup>
     <ProjectReference Include="../Blink/Blink.csproj" />
     <ProjectReference Include="../Blink.Enigma/Blink.Enigma.csproj" />
+    
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Enigma-Framework" Version="1.0.1" />
